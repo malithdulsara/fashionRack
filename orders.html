@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Orders - FashionRack</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Order History</h1>
+<nav>
+<a href="index.html" title="Point of Sale">Cart</a>
+<a href="products.html" title="Manage Products">Products</a>
+<a href="customers.html" title="Manage Customers">Customers</a>
+<a href="orders.html" title="View Orders">Orders</a>
+</nav>
+</header>
+
+<main class="container">
+<section class="list-box full">
+<h2>Saved Orders</h2>
+<div style="overflow-x: auto;">
+<table>
+<thead><tr><th>#</th><th>Date</th><th>Customer</th><th>Total (Rs.)</th><th>Actions</th></tr></thead>
+<tbody id="ordersTable"></tbody>
+</table>
+</div>
+</section>
+</main>
+
+<footer>
+<p>FashionRack • Order History</p>
+</footer>
+
+<script src="app.js"></script>
+<script src="orders.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Products - FashionRack</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Product Management</h1>
+<nav>
+<a href="index.html" title="Point of Sale">Cart</a>
+<a href="products.html" title="Manage Products">Products</a>
+<a href="customers.html" title="Manage Customers">Customers</a>
+<a href="orders.html" title="View Orders">Orders</a>
+</nav>
+</header>
+
+<main class="container">
+<section class="form-box" style="max-width: 400px;">
+<h2>Add / Update Product</h2>
+<input type="hidden" id="productId">
+<label>Name</label>
+<input id="prodName" placeholder="T-Shirt">
+<label>Category</label>
+<input id="prodCategory" placeholder="Shirts">
+<label>Price (Rs.)</label>
+<input id="prodPrice" type="number" min="0" value="0">
+<button id="saveProduct">Save Product</button>
+<button id="clearProduct" class="muted">Clear</button>
+</section>
+
+<section class="list-box full">
+<h2>Product List</h2>
+<div style="overflow-x: auto;">
+<table>
+<thead><tr><th>Name</th><th>Category</th><th>Price</th><th>Actions</th></tr></thead>
+<tbody id="productTable"></tbody>
+</table>
+</div>
+</section>
+</main>
+
+<footer>
+<p>FashionRack • Product Management</p>
+</footer>
+
+<script src="app.js"></script>
+<script src="products.js"></script>
+</body>
+</html>

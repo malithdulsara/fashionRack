@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Customers - FashionRack</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Customer Management</h1>
+      <nav>
+        <a href="index.html" title="Point of Sale">Cart</a>
+        <a href="products.html" title="Manage Products">Products</a>
+        <a href="customers.html" title="Manage Customers">Customers</a>
+        <a href="orders.html" title="View Orders">Orders</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="form-box" style="max-width: 400px">
+        <h2>Add / Update Customer</h2>
+        <input type="hidden" id="customerId" />
+        <label for="custName">Full Name *</label>
+        <input
+          id="custName"
+          placeholder="Enter customer name"
+          required
+          autofocus
+        />
+        <label for="custPhone">Phone Number *</label>
+        <input id="custPhone" placeholder="0771234567" required />
+        <label for="custEmail">Email Address *</label>
+        <input id="custEmail" placeholder="customer@example.com" required />
+        <button id="saveCustomer" class="primary">Save Customer</button>
+        <button id="clearCustomer" class="muted">Clear Form</button>
+      </section>
+
+      <section class="list-box full">
+        <h2>Customer List</h2>
+        <div style="overflow-x: auto">
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="customerTable"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>FashionRack • Customer Management</p>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="customers.js"></script>
+  </body>
+</html>
